@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: spring-batch-async-bug
+  batch:
+    job:
+      enabled: false
