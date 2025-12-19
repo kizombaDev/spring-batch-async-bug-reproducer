@@ -27,7 +27,7 @@ class SpringBatchAsyncBugApplicationTests {
     Job job;
 
 	@Test
-	void contextLoads() throws JobInstanceAlreadyCompleteException, InvalidJobParametersException, JobExecutionAlreadyRunningException, JobRestartException {
+	void reproduceAsyncBug() throws JobInstanceAlreadyCompleteException, InvalidJobParametersException, JobExecutionAlreadyRunningException, JobRestartException {
         jobOperator.start(job, new JobParameters(Set.of(
                 new JobParameter<>("param", UUID.randomUUID().toString(), String.class, true))));
 	}
